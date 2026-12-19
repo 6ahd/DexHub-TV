@@ -30,14 +30,19 @@
 
 ## Install · التثبيت
 
-| Your box · جهازك | Download · التحميل |
-|---|---|
-| **32-bit:** most Google TV and Android TV boxes, Fire TV Stick, Chromecast with Google TV · أغلب أجهزة Google TV وAndroid TV | [**Dex Hub TV, 32-bit APK**](https://github.com/6ahd/DexHub-TV/releases/latest/download/app-full-armeabi-v7a-release.apk) |
-| **64-bit:** Nvidia Shield, Ugoos and other 64-bit boxes · الأجهزة 64-بت | [**Dex Hub TV, 64-bit APK**](https://github.com/6ahd/DexHub-TV/releases/latest/download/app-full-arm64-v8a-release.apk) |
+| Your box · جهازك | [Downloader](https://www.aftvnews.com/downloader/) code · كود Downloader | Download · التحميل |
+|---|:--:|---|
+| **32-bit:** most Google TV and Android TV boxes, Fire TV Stick, Chromecast with Google TV · أغلب أجهزة Google TV وAndroid TV | **`2017868`** | [**Dex Hub TV, 32-bit APK**](https://github.com/6ahd/DexHub-TV/releases/latest/download/app-full-armeabi-v7a-release.apk) |
+| **64-bit:** Nvidia Shield, Ugoos and other 64-bit boxes · الأجهزة 64-بت | **`5869303`** | [**Dex Hub TV, 64-bit APK**](https://github.com/6ahd/DexHub-TV/releases/latest/download/app-full-arm64-v8a-release.apk) |
+| **Dex Hub Home:** the home screen (launcher) · الشاشة الرئيسية (اللانشر) | **`2374506`** | [**Dex Hub Home APK**](https://github.com/6ahd/DexHub-Home/releases/latest/download/DexHubHome.apk) |
+
+With Downloader by AFTVnews: install it from your box's app store, allow it to install unknown apps, type the code, press Go, then Install.
 
 Not sure? Take the 32-bit one, it runs everywhere. Once installed, the app offers each new version by itself.
 
 <div dir="rtl">
+
+بتطبيق Downloader من AFTVnews: نزّله من متجر جهازك، واسمح له يثبّت التطبيقات من مصادر غير معروفة، واكتب الكود واضغط Go، وبعدها Install.
 
 مو متأكد؟ نزّل نسخة 32-بت، تشتغل على كل الأجهزة. وبعد التثبيت التطبيق يعرض عليك كل تحديث جديد بنفسه.
 
