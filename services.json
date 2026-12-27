@@ -1,0 +1,4 @@
+{
+  "anis": { "address": "https://radio.anis-fm.workers.dev/live/{id}?token={token}", "old": ["http://radio.anisfm.vip/live/{id}?token={token}"] },
+  "fox": { "address": "http://vulpfm.cc/{id}?token={token}" }
+}
