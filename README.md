@@ -12,7 +12,8 @@
   <a href="#install--التثبيت"><b>Install · التثبيت</b></a> &nbsp;·&nbsp;
   <a href="#what-you-get--وش-فيه"><b>What you get · وش فيه</b></a> &nbsp;·&nbsp;
   <a href="#a-look-around--نظرة"><b>A look around · نظرة</b></a> &nbsp;·&nbsp;
-  <a href="#zidoo-and-dune-hd--زيدو-و-dune-hd"><b>Zidoo · زيدو</b></a>
+  <a href="#zidoo-and-dune-hd--زيدو-و-dune-hd"><b>Zidoo · زيدو</b></a> &nbsp;·&nbsp;
+  <a href="https://ko-fi.com/dexworld"><b>♥ Support · الدعم</b></a>
 </p>
 
 <p align="center">
@@ -138,6 +139,16 @@ Use the 64-bit build, code **`5869303`**. The Dune HD part is new and still bein
 | **[Dex Hub Home](https://github.com/6ahd/DexHub-Home/releases/latest)** | A home screen for Android TV built around Dex Hub TV · شاشة رئيسية لأندرويد TV مبنية حول Dex Hub TV |
 | **[Dex Hub for phones](https://github.com/6ahd/DexHub-Mobile)** | Dex Hub for Android phones (coming soon) · Dex Hub للجوالات (قريباً) |
 | **[Dex Hub for Kodi](https://github.com/6ahd/plugin.video.dexhub)** | The Kodi add-on · إضافة كودي |
+
+## Support · الدعم
+
+Dex Hub is free, and everything in it works without paying. If you like it, you can [support its development on Ko-fi](https://ko-fi.com/dexworld).
+
+<div dir="rtl">
+
+Dex Hub مجاني، وكل شيء فيه يشتغل بدون دفع. إذا عجبك، تقدر [تدعم تطويره على Ko-fi](https://ko-fi.com/dexworld).
+
+</div>
 
 ## Credits · شكر
 
