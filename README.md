@@ -16,9 +16,10 @@
   <a href="https://ko-fi.com/dexworld"><b>♥ Support · الدعم</b></a>
 </p>
 
+https://github.com/user-attachments/assets/3bec9a5c-73c7-45ba-b994-f898c6d280bd
+
 <p align="center">
-  <a href="https://github.com/6ahd/DexHub-TV/raw/main/docs/dexhub/DexHub-film-en.mp4"><img src="docs/dexhub/film.gif" alt="Dex Hub TV, the film" width="100%"></a>
-  <br><sub><a href="https://github.com/6ahd/DexHub-TV/raw/main/docs/dexhub/DexHub-film-en.mp4"><b>▶ Watch the film (1:16)</b></a> · <a href="https://github.com/6ahd/DexHub-TV/raw/main/docs/dexhub/DexHub-film-en.mp4"><b>شاهد الفيلم كامل</b></a></sub>
+  <sub>The film, 1:16 · الفيلم، دقيقة و16 ثانية &nbsp;·&nbsp; <a href="https://github.com/6ahd/DexHub-TV/raw/main/docs/dexhub/DexHub-film-en.mp4"><b>Download in higher quality · نزّله بجودة أعلى</b></a></sub>
 </p>
 
 ## Dex Hub TV
