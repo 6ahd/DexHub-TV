@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="docs/dexhub/DexHub-film-en.mp4"><img src="docs/dexhub/film.gif" alt="Dex Hub TV, the film" width="100%"></a>
-  <br><sub><a href="docs/dexhub/DexHub-film-en.mp4"><b>▶ Watch the film (1:16)</b></a> · <a href="docs/dexhub/DexHub-film-en.mp4"><b>شاهد الفيلم كامل</b></a></sub>
+  <a href="https://github.com/6ahd/DexHub-TV/raw/main/docs/dexhub/DexHub-film-en.mp4"><img src="docs/dexhub/film.gif" alt="Dex Hub TV, the film" width="100%"></a>
+  <br><sub><a href="https://github.com/6ahd/DexHub-TV/raw/main/docs/dexhub/DexHub-film-en.mp4"><b>▶ Watch the film (1:16)</b></a> · <a href="https://github.com/6ahd/DexHub-TV/raw/main/docs/dexhub/DexHub-film-en.mp4"><b>شاهد الفيلم كامل</b></a></sub>
 </p>
 
 ## Dex Hub TV
